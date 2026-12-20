@@ -1,4 +1,4 @@
-# 🔍 OLX Market Intelligence
+# OLX Research Scraper
 ### 📊 Advanced Market Research & Competitive Analysis Tool
 
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
@@ -69,8 +69,8 @@
 ### **Installation**
 ```bash
 # Clone repository
-git clone https://github.com/tavaresgmg/OLX-Research-Scraper.git
-cd OLX-Research-Scraper
+git clone https://github.com/tavaresgmg/olx-research-scraper.git
+cd olx-research-scraper
 
 # Setup virtual environment
 python -m venv venv
